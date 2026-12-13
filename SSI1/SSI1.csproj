@@ -13,7 +13,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="dane.csv">
+    <None Update="Lab1\Dane\dane.csv">
+      <Link>dane.csv</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
